@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "kyoei",
+      "title": "巨影 KYOEI",
+      "text": "巨大なものから、逃げろ。",
+      "title_en": "KYOEI",
+      "text_en": "Run from the giants.",
+      "banner": "banners/kyoei.jpg",
+      "ios": "https://apps.apple.com/app/id6820296391",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.kyoei",
+      "web": "https://bunkyo-lab.com/gamestudio/kyoei/"
+    },
+    {
+      "id": "rakko",
+      "title": "落光 RAKKŌ",
+      "text": "光へ、落ちていく。",
+      "title_en": "RAKKŌ",
+      "text_en": "Fall toward the light.",
+      "banner": "banners/rakko.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/rakko/play/",
+      "new": true
+    },
+    {
+      "id": "hyakki-yako",
+      "title": "百鬼夜校",
+      "text": "夜の学校で、100人ゾンビおにごっこ。",
+      "title_en": "HYAKKI YAKŌ",
+      "text_en": "Zombie tag with 100 people at a night school.",
+      "banner": "banners/hyakki-yako.jpg",
+      "ios": "https://apps.apple.com/app/id6829425340",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.hyakkiyako",
+      "web": "https://bunkyo-lab.com/gamestudio/hyakki-yako/"
+    },
+    {
+      "id": "tenjo",
+      "title": "おとせ！天井ボール",
+      "text": "天井のボール、ぜんぶ落とそう！",
+      "title_en": "CEILING SMASH",
+      "text_en": "Knock the balls down from the gym ceiling.",
+      "banner": "banners/tenjo.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/tenjo/play/"
+    },
+    {
+      "id": "isshu",
+      "title": "一蹴 ISSHŪ",
+      "text": "15ステージを蹴りぬけ、ベルトを取り返せ。",
+      "title_en": "ISSHŪ",
+      "text_en": "Kick through 15 stages to win back the belt.",
+      "banner": "banners/isshu.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/isshu/play/"
+    },
+    {
+      "id": "kotsun",
+      "title": "コツン！かえりみち",
+      "text": "石をけって、おうちまでかえろう。",
+      "title_en": "Kick It Home!",
+      "text_en": "Kick a stone all the way home.",
+      "banner": "banners/kotsun.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/kotsun/play/"
+    },
+    {
+      "id": "kerikeri",
+      "title": "けりけり スイーッ！",
+      "text": "ともだちと、キックバイクレース。",
+      "title_en": "Kick & Glide!",
+      "text_en": "Race your friends on a balance bike.",
+      "banner": "banners/kerikeri.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/kerikeri/play/"
+    },
+    {
+      "id": "shirosen",
+      "title": "しろせん かえりみち",
+      "text": "白いところだけふんで、おうちにかえろう。",
+      "title_en": "Shirosen: Walk the White Lines",
+      "text_en": "Walk home on the white lines.",
+      "banner": "banners/shirosen.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/shirosen/play/"
+    },
+    {
+      "id": "tonton-skip",
+      "title": "トントン水切り",
+      "text": "石を投げて、水面をトントン。",
+      "title_en": "Ton-Ton Skip!",
+      "text_en": "Skip stones across rivers around the world.",
+      "banner": "banners/tonton-skip.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/tonton-skip/play/"
+    },
+    {
+      "id": "fence-hero",
+      "title": "フェンス際ヒーロー",
+      "text": "フェンスをよじ登って、ホームランをもぎ取れ。",
+      "title_en": "Fence Hero",
+      "text_en": "Climb the wall and rob the home run.",
+      "banner": "banners/fence-hero.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/fence-hero/play/"
+    },
+    {
+      "id": "flag-up-offside",
+      "title": "あげろ！オフサイド",
+      "text": "副審になって、オフサイドなら旗を上げよう。",
+      "title_en": "Flag Up! Offside",
+      "text_en": "Be the linesman and flag the offside.",
+      "banner": "banners/flag-up-offside.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/flag-up-offside/play/"
+    },
+    {
+      "id": "hime-kocchi",
+      "title": "ひめさま、こっち！",
+      "text": "土地をすべらせて、ひめさまをお城へ。",
+      "title_en": "This Way, Princess!",
+      "text_en": "Slide the land and lead the princess home.",
+      "banner": "banners/hime-kocchi.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/hime-kocchi/play/"
+    },
+    {
+      "id": "onigokko",
+      "title": "にげきれ！おにごっこ",
+      "text": "おにからにげきれ！ 公園から宇宙まで。",
+      "title_en": "ONI TAG: Run for It!",
+      "text_en": "Run from the oni, from the park to outer space.",
+      "banner": "banners/onigokko.jpg",
+      "web": "https://bunkyo-lab.com/gamestudio/onigokko/play/"
+    }
+  ]
+}
