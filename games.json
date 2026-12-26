@@ -60,6 +60,8 @@
       "title_en": "ISSHŪ",
       "text_en": "Kick through 15 stages to win back the belt.",
       "banner": "banners/isshu.jpg",
+      "ios": "https://apps.apple.com/app/id6837790237",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.isshu",
       "web": "https://bunkyo-lab.com/gamestudio/isshu/play/"
     },
     {
@@ -96,6 +98,7 @@
       "title_en": "Ton-Ton Skip!",
       "text_en": "Skip stones across rivers around the world.",
       "banner": "banners/tonton-skip.jpg",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.tontonskip",
       "web": "https://bunkyo-lab.com/gamestudio/tonton-skip/play/"
     },
     {
@@ -105,6 +108,7 @@
       "title_en": "Fence Hero",
       "text_en": "Climb the wall and rob the home run.",
       "banner": "banners/fence-hero.jpg",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.fencehero",
       "web": "https://bunkyo-lab.com/gamestudio/fence-hero/play/"
     },
     {
