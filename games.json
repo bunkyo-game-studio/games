@@ -13,6 +13,17 @@
       "web": "https://bunkyo-lab.com/gamestudio/kyoei/"
     },
     {
+      "id": "freekick",
+      "title": "まがれ！フリーキック",
+      "text": "指でなぞれば、ボールが曲がる。",
+      "title_en": "Bend It! Free Kick",
+      "text_en": "Draw the curve and bend it in.",
+      "banner": "banners/freekick.jpg",
+      "android": "https://play.google.com/store/apps/details?id=com.bunkyolab.freekick",
+      "web": "https://bunkyo-lab.com/gamestudio/freekick/play/",
+      "new": true
+    },
+    {
       "id": "rakko",
       "title": "落光 RAKKŌ",
       "text": "光へ、落ちていく。",
