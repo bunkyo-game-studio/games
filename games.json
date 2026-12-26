@@ -24,6 +24,17 @@
       "new": true
     },
     {
+      "id": "yokero",
+      "title": "よけろ！ドッジボール",
+      "text": "さいごの ひとりまで、よけろ。",
+      "title_en": "Dodge It! Dodgeball",
+      "text_en": "Be the last red cap standing.",
+      "banner": "banners/yokero.jpg",
+      "ios": "https://apps.apple.com/app/id6851537196",
+      "web": "https://bunkyo-lab.com/gamestudio/yokero/play/",
+      "new": true
+    },
+    {
       "id": "rakko",
       "title": "落光 RAKKŌ",
       "text": "光へ、落ちていく。",
